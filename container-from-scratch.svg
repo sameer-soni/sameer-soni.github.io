@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" role="img" aria-labelledby="t">
+  <title id="t">Terminal: building container-from-scratch in Go and running a shell inside an Alpine container</title>
+  <defs>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.06"/></pattern>
+  </defs>
+  <rect width="1440" height="810" fill="#000"/>
+  <rect width="1440" height="810" fill="url(#dots)"/>
+  <rect x="120" y="90" width="1200" height="630" rx="14" fill="#0b0b0c" stroke="#1f2937"/>
+  <rect x="120" y="90" width="1200" height="52" rx="14" fill="#111113"/>
+  <rect x="120" y="128" width="1200" height="14" fill="#111113"/>
+  <line x1="120" y1="142" x2="1320" y2="142" stroke="#1f2937"/>
+  <circle cx="152" cy="116" r="7" fill="#374151"/><circle cx="176" cy="116" r="7" fill="#374151"/><circle cx="200" cy="116" r="7" fill="#4ade80"/>
+  <text x="720" y="122" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#6b7280">container-from-scratch · main.go</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26">
+    <text x="170" y="210" fill="#6b7280"># namespaces · pivot_root · cgroups v2, in one Go file</text>
+    <text x="170" y="262"><tspan fill="#4ade80">$</tspan><tspan fill="#e5e7eb"> go build -o mycontainer main.go</tspan></text>
+    <text x="170" y="310"><tspan fill="#4ade80">$</tspan><tspan fill="#e5e7eb"> sudo ./mycontainer run /bin/sh</tspan></text>
+    <text x="170" y="382"><tspan fill="#4ade80">/ #</tspan><tspan fill="#e5e7eb"> hostname</tspan></text>
+    <text x="170" y="424" fill="#9ca3af">container</text>
+    <text x="170" y="482"><tspan fill="#4ade80">/ #</tspan><tspan fill="#e5e7eb"> grep ^NAME /etc/os-release</tspan></text>
+    <text x="170" y="524" fill="#9ca3af">NAME="Alpine Linux"</text>
+    <text x="170" y="582"><tspan fill="#4ade80">/ #</tspan><tspan fill="#e5e7eb"> ps</tspan><tspan fill="#6b7280">  # only the container's own processes</tspan></text>
+    <text x="170" y="624" fill="#6b7280"># cgroups v2: memory.max=100M, pids.max=64</text>
+    <text x="170" y="680"><tspan fill="#4ade80">/ #</tspan><tspan fill="#e5e7eb"> </tspan><tspan fill="#4ade80">█</tspan></text>
+  </g>
+</svg>
